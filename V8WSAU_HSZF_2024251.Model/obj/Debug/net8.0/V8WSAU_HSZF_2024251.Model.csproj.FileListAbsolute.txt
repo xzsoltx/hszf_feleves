@@ -1,0 +1,11 @@
+C:\Users\rumin\OneDrive\Asztali gép\OE-tárgyak\HaladóSzft\V8WSAU_HSZF_2024251\V8WSAU_HSZF_2024251.Model\bin\Debug\net8.0\V8WSAU_HSZF_2024251.Model.deps.json
+C:\Users\rumin\OneDrive\Asztali gép\OE-tárgyak\HaladóSzft\V8WSAU_HSZF_2024251\V8WSAU_HSZF_2024251.Model\bin\Debug\net8.0\V8WSAU_HSZF_2024251.Model.dll
+C:\Users\rumin\OneDrive\Asztali gép\OE-tárgyak\HaladóSzft\V8WSAU_HSZF_2024251\V8WSAU_HSZF_2024251.Model\bin\Debug\net8.0\V8WSAU_HSZF_2024251.Model.pdb
+C:\Users\rumin\OneDrive\Asztali gép\OE-tárgyak\HaladóSzft\V8WSAU_HSZF_2024251\V8WSAU_HSZF_2024251.Model\obj\Debug\net8.0\V8WSAU_HSZF_2024251.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rumin\OneDrive\Asztali gép\OE-tárgyak\HaladóSzft\V8WSAU_HSZF_2024251\V8WSAU_HSZF_2024251.Model\obj\Debug\net8.0\V8WSAU_HSZF_2024251.Model.AssemblyInfoInputs.cache
+C:\Users\rumin\OneDrive\Asztali gép\OE-tárgyak\HaladóSzft\V8WSAU_HSZF_2024251\V8WSAU_HSZF_2024251.Model\obj\Debug\net8.0\V8WSAU_HSZF_2024251.Model.AssemblyInfo.cs
+C:\Users\rumin\OneDrive\Asztali gép\OE-tárgyak\HaladóSzft\V8WSAU_HSZF_2024251\V8WSAU_HSZF_2024251.Model\obj\Debug\net8.0\V8WSAU_HSZF_2024251.Model.csproj.CoreCompileInputs.cache
+C:\Users\rumin\OneDrive\Asztali gép\OE-tárgyak\HaladóSzft\V8WSAU_HSZF_2024251\V8WSAU_HSZF_2024251.Model\obj\Debug\net8.0\V8WSAU_HSZF_2024251.Model.dll
+C:\Users\rumin\OneDrive\Asztali gép\OE-tárgyak\HaladóSzft\V8WSAU_HSZF_2024251\V8WSAU_HSZF_2024251.Model\obj\Debug\net8.0\refint\V8WSAU_HSZF_2024251.Model.dll
+C:\Users\rumin\OneDrive\Asztali gép\OE-tárgyak\HaladóSzft\V8WSAU_HSZF_2024251\V8WSAU_HSZF_2024251.Model\obj\Debug\net8.0\V8WSAU_HSZF_2024251.Model.pdb
+C:\Users\rumin\OneDrive\Asztali gép\OE-tárgyak\HaladóSzft\V8WSAU_HSZF_2024251\V8WSAU_HSZF_2024251.Model\obj\Debug\net8.0\ref\V8WSAU_HSZF_2024251.Model.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "V8WSAU_HSZF_2024251.Model/1.0.0": {
+        "runtime": {
+          "V8WSAU_HSZF_2024251.Model.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "V8WSAU_HSZF_2024251.Model/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

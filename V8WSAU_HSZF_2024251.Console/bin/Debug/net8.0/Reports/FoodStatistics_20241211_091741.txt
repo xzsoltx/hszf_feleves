@@ -1,0 +1,128 @@
+{
+  "FoodId": 1,
+  "Name": "Kibble",
+  "UnitOfMeasurement": "kg",
+  "Quantity": 10,
+  "WarningThreshold": 2
+}[
+  {
+    "ActivityId": 2,
+    "Date": "2024-05-06T05:58:37",
+    "Type": "Feeding",
+    "Comments": "Activity for pet Buddy",
+    "FoodEntityFK": 1,
+    "Consumed": 0.5,
+    "PetEntityFK": 1
+  },
+  {
+    "ActivityId": 4,
+    "Date": "2024-06-07T18:26:27",
+    "Type": "Feeding",
+    "Comments": "Activity for pet Buddy",
+    "FoodEntityFK": 1,
+    "Consumed": 0.5,
+    "PetEntityFK": 1
+  },
+  {
+    "ActivityId": 6,
+    "Date": "2024-10-25T19:31:16",
+    "Type": "Feeding",
+    "Comments": "Activity for pet Buddy",
+    "FoodEntityFK": 1,
+    "Consumed": 0.5,
+    "PetEntityFK": 1
+  },
+  {
+    "ActivityId": 8,
+    "Date": "2024-01-05T22:12:13",
+    "Type": "Feeding",
+    "Comments": "Activity for pet Buddy",
+    "FoodEntityFK": 1,
+    "Consumed": 0.5,
+    "PetEntityFK": 1
+  },
+  {
+    "ActivityId": 10,
+    "Date": "2024-09-24T03:29:33",
+    "Type": "Feeding",
+    "Comments": "Activity for pet Buddy",
+    "FoodEntityFK": 1,
+    "Consumed": 0.5,
+    "PetEntityFK": 1
+  },
+  {
+    "ActivityId": 12,
+    "Date": "2024-10-18T19:32:15",
+    "Type": "Feeding",
+    "Comments": "Activity for pet Buddy",
+    "FoodEntityFK": 1,
+    "Consumed": 0.5,
+    "PetEntityFK": 1
+  },
+  {
+    "ActivityId": 14,
+    "Date": "2024-09-21T04:36:36",
+    "Type": "Feeding",
+    "Comments": "Activity for pet Buddy",
+    "FoodEntityFK": 1,
+    "Consumed": 0.5,
+    "PetEntityFK": 1
+  },
+  {
+    "ActivityId": 16,
+    "Date": "2024-11-22T09:31:17",
+    "Type": "Feeding",
+    "Comments": "Activity for pet Buddy",
+    "FoodEntityFK": 1,
+    "Consumed": 0.5,
+    "PetEntityFK": 1
+  },
+  {
+    "ActivityId": 18,
+    "Date": "2024-02-03T22:36:45",
+    "Type": "Feeding",
+    "Comments": "Activity for pet Buddy",
+    "FoodEntityFK": 1,
+    "Consumed": 0.5,
+    "PetEntityFK": 1
+  },
+  {
+    "ActivityId": 20,
+    "Date": "2024-02-04T00:03:02",
+    "Type": "Feeding",
+    "Comments": "Activity for pet Buddy",
+    "FoodEntityFK": 1,
+    "Consumed": 0.5,
+    "PetEntityFK": 1
+  },
+  {
+    "ActivityId": 22,
+    "Date": "2024-02-28T20:19:35",
+    "Type": "Feeding",
+    "Comments": "Activity for pet Buddy",
+    "FoodEntityFK": 1,
+    "Consumed": 0.5,
+    "PetEntityFK": 1
+  },
+  {
+    "ActivityId": 24,
+    "Date": "2024-10-30T10:01:57",
+    "Type": "Feeding",
+    "Comments": "Activity for pet Buddy",
+    "FoodEntityFK": 1,
+    "Consumed": 0.5,
+    "PetEntityFK": 1
+  }
+]{
+  "FoodId": 2,
+  "Name": "Vegetables",
+  "UnitOfMeasurement": "kg",
+  "Quantity": 5,
+  "WarningThreshold": 1
+}[]{
+  "FoodId": 3,
+  "Name": "Insects",
+  "UnitOfMeasurement": "grams",
+  "Quantity": 100,
+  "WarningThreshold": 20
+}[]

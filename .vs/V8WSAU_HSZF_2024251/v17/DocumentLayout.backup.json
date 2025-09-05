@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{246B0D78-4CFC-438E-9FE7-E67628B04EA2}|V8WSAU_HSZF_2024251.Console\\V8WSAU_HSZF_2024251.Console.csproj|c:\\users\\rumin\\onedrive\\asztali g\u00E9p\\oe-t\u00E1rgyak\\halad\u00F3szft\\v8wsau_hszf_2024251\\v8wsau_hszf_2024251.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{246B0D78-4CFC-438E-9FE7-E67628B04EA2}|V8WSAU_HSZF_2024251.Console\\V8WSAU_HSZF_2024251.Console.csproj|solutionrelative:v8wsau_hszf_2024251.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B50C56A-6A39-4057-B68B-F4936F662EEB}|V8WSAU_HSZF_2024251.Application\\V8WSAU_HSZF_2024251.Application.csproj|c:\\users\\rumin\\onedrive\\asztali g\u00E9p\\oe-t\u00E1rgyak\\halad\u00F3szft\\v8wsau_hszf_2024251\\v8wsau_hszf_2024251.application\\petservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B50C56A-6A39-4057-B68B-F4936F662EEB}|V8WSAU_HSZF_2024251.Application\\V8WSAU_HSZF_2024251.Application.csproj|solutionrelative:v8wsau_hszf_2024251.application\\petservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DB8DF7F-9957-4D5C-9F36-FB90946CE1C6}|V8WSAU_HSZF_2024251.Persistence.MsSql\\V8WSAU_HSZF_2024251.Persistence.MsSql.csproj|c:\\users\\rumin\\onedrive\\asztali g\u00E9p\\oe-t\u00E1rgyak\\halad\u00F3szft\\v8wsau_hszf_2024251\\v8wsau_hszf_2024251.persistence.mssql\\petdataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DB8DF7F-9957-4D5C-9F36-FB90946CE1C6}|V8WSAU_HSZF_2024251.Persistence.MsSql\\V8WSAU_HSZF_2024251.Persistence.MsSql.csproj|solutionrelative:v8wsau_hszf_2024251.persistence.mssql\\petdataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9EDC3A1-29B0-4839-85BB-3B1DE6EDC7BA}|V8WSAU_HSZF_2024251.Test\\V8WSAU_HSZF_2024251.Test.csproj|c:\\users\\rumin\\onedrive\\asztali g\u00E9p\\oe-t\u00E1rgyak\\halad\u00F3szft\\v8wsau_hszf_2024251\\v8wsau_hszf_2024251.test\\tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9EDC3A1-29B0-4839-85BB-3B1DE6EDC7BA}|V8WSAU_HSZF_2024251.Test\\V8WSAU_HSZF_2024251.Test.csproj|solutionrelative:v8wsau_hszf_2024251.test\\tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B50C56A-6A39-4057-B68B-F4936F662EEB}|V8WSAU_HSZF_2024251.Application\\V8WSAU_HSZF_2024251.Application.csproj|c:\\users\\rumin\\onedrive\\asztali g\u00E9p\\oe-t\u00E1rgyak\\halad\u00F3szft\\v8wsau_hszf_2024251\\v8wsau_hszf_2024251.application\\activityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B50C56A-6A39-4057-B68B-F4936F662EEB}|V8WSAU_HSZF_2024251.Application\\V8WSAU_HSZF_2024251.Application.csproj|solutionrelative:v8wsau_hszf_2024251.application\\activityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CCF1ED-321A-4FC9-8B6C-D02A929D033C}|V8WSAU_HSZF_2024251.Model\\V8WSAU_HSZF_2024251.Model.csproj|c:\\users\\rumin\\onedrive\\asztali g\u00E9p\\oe-t\u00E1rgyak\\halad\u00F3szft\\v8wsau_hszf_2024251\\v8wsau_hszf_2024251.model\\activityentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CCF1ED-321A-4FC9-8B6C-D02A929D033C}|V8WSAU_HSZF_2024251.Model\\V8WSAU_HSZF_2024251.Model.csproj|solutionrelative:v8wsau_hszf_2024251.model\\activityentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CCF1ED-321A-4FC9-8B6C-D02A929D033C}|V8WSAU_HSZF_2024251.Model\\V8WSAU_HSZF_2024251.Model.csproj|c:\\users\\rumin\\onedrive\\asztali g\u00E9p\\oe-t\u00E1rgyak\\halad\u00F3szft\\v8wsau_hszf_2024251\\v8wsau_hszf_2024251.model\\foodentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CCF1ED-321A-4FC9-8B6C-D02A929D033C}|V8WSAU_HSZF_2024251.Model\\V8WSAU_HSZF_2024251.Model.csproj|solutionrelative:v8wsau_hszf_2024251.model\\foodentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CCF1ED-321A-4FC9-8B6C-D02A929D033C}|V8WSAU_HSZF_2024251.Model\\V8WSAU_HSZF_2024251.Model.csproj|c:\\users\\rumin\\onedrive\\asztali g\u00E9p\\oe-t\u00E1rgyak\\halad\u00F3szft\\v8wsau_hszf_2024251\\v8wsau_hszf_2024251.model\\petentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CCF1ED-321A-4FC9-8B6C-D02A929D033C}|V8WSAU_HSZF_2024251.Model\\V8WSAU_HSZF_2024251.Model.csproj|solutionrelative:v8wsau_hszf_2024251.model\\petentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DB8DF7F-9957-4D5C-9F36-FB90946CE1C6}|V8WSAU_HSZF_2024251.Persistence.MsSql\\V8WSAU_HSZF_2024251.Persistence.MsSql.csproj|c:\\users\\rumin\\onedrive\\asztali g\u00E9p\\oe-t\u00E1rgyak\\halad\u00F3szft\\v8wsau_hszf_2024251\\v8wsau_hszf_2024251.persistence.mssql\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DB8DF7F-9957-4D5C-9F36-FB90946CE1C6}|V8WSAU_HSZF_2024251.Persistence.MsSql\\V8WSAU_HSZF_2024251.Persistence.MsSql.csproj|solutionrelative:v8wsau_hszf_2024251.persistence.mssql\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DB8DF7F-9957-4D5C-9F36-FB90946CE1C6}|V8WSAU_HSZF_2024251.Persistence.MsSql\\V8WSAU_HSZF_2024251.Persistence.MsSql.csproj|c:\\users\\rumin\\onedrive\\asztali g\u00E9p\\oe-t\u00E1rgyak\\halad\u00F3szft\\v8wsau_hszf_2024251\\v8wsau_hszf_2024251.persistence.mssql\\fooddataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DB8DF7F-9957-4D5C-9F36-FB90946CE1C6}|V8WSAU_HSZF_2024251.Persistence.MsSql\\V8WSAU_HSZF_2024251.Persistence.MsSql.csproj|solutionrelative:v8wsau_hszf_2024251.persistence.mssql\\fooddataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DB8DF7F-9957-4D5C-9F36-FB90946CE1C6}|V8WSAU_HSZF_2024251.Persistence.MsSql\\V8WSAU_HSZF_2024251.Persistence.MsSql.csproj|c:\\users\\rumin\\onedrive\\asztali g\u00E9p\\oe-t\u00E1rgyak\\halad\u00F3szft\\v8wsau_hszf_2024251\\v8wsau_hszf_2024251.persistence.mssql\\activitydataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DB8DF7F-9957-4D5C-9F36-FB90946CE1C6}|V8WSAU_HSZF_2024251.Persistence.MsSql\\V8WSAU_HSZF_2024251.Persistence.MsSql.csproj|solutionrelative:v8wsau_hszf_2024251.persistence.mssql\\activitydataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B50C56A-6A39-4057-B68B-F4936F662EEB}|V8WSAU_HSZF_2024251.Application\\V8WSAU_HSZF_2024251.Application.csproj|c:\\users\\rumin\\onedrive\\asztali g\u00E9p\\oe-t\u00E1rgyak\\halad\u00F3szft\\v8wsau_hszf_2024251\\v8wsau_hszf_2024251.application\\foodservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B50C56A-6A39-4057-B68B-F4936F662EEB}|V8WSAU_HSZF_2024251.Application\\V8WSAU_HSZF_2024251.Application.csproj|solutionrelative:v8wsau_hszf_2024251.application\\foodservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Console\\Program.cs",
+              "RelativeDocumentMoniker": "V8WSAU_HSZF_2024251.Console\\Program.cs",
+              "ToolTip": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Console\\Program.cs",
+              "RelativeToolTip": "V8WSAU_HSZF_2024251.Console\\Program.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAcwLoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T04:45:08.995Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PetEntity.cs",
+              "DocumentMoniker": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Model\\PetEntity.cs",
+              "RelativeDocumentMoniker": "V8WSAU_HSZF_2024251.Model\\PetEntity.cs",
+              "ToolTip": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Model\\PetEntity.cs",
+              "RelativeToolTip": "V8WSAU_HSZF_2024251.Model\\PetEntity.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwCAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T04:40:48.476Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FoodEntity.cs",
+              "DocumentMoniker": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Model\\FoodEntity.cs",
+              "RelativeDocumentMoniker": "V8WSAU_HSZF_2024251.Model\\FoodEntity.cs",
+              "ToolTip": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Model\\FoodEntity.cs",
+              "RelativeToolTip": "V8WSAU_HSZF_2024251.Model\\FoodEntity.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwB8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T11:03:17.9Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ActivityEntity.cs",
+              "DocumentMoniker": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Model\\ActivityEntity.cs",
+              "RelativeDocumentMoniker": "V8WSAU_HSZF_2024251.Model\\ActivityEntity.cs",
+              "ToolTip": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Model\\ActivityEntity.cs",
+              "RelativeToolTip": "V8WSAU_HSZF_2024251.Model\\ActivityEntity.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T19:57:26.341Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Persistence.MsSql\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "V8WSAU_HSZF_2024251.Persistence.MsSql\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Persistence.MsSql\\AppDbContext.cs",
+              "RelativeToolTip": "V8WSAU_HSZF_2024251.Persistence.MsSql\\AppDbContext.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowC4AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T03:11:04.173Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PetDataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Persistence.MsSql\\PetDataProvider.cs",
+              "RelativeDocumentMoniker": "V8WSAU_HSZF_2024251.Persistence.MsSql\\PetDataProvider.cs",
+              "ToolTip": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Persistence.MsSql\\PetDataProvider.cs",
+              "RelativeToolTip": "V8WSAU_HSZF_2024251.Persistence.MsSql\\PetDataProvider.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowA4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T03:16:52.974Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PetService.cs",
+              "DocumentMoniker": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Application\\PetService.cs",
+              "RelativeDocumentMoniker": "V8WSAU_HSZF_2024251.Application\\PetService.cs",
+              "ToolTip": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Application\\PetService.cs",
+              "RelativeToolTip": "V8WSAU_HSZF_2024251.Application\\PetService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T15:12:10.459Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ActivityService.cs",
+              "DocumentMoniker": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Application\\ActivityService.cs",
+              "RelativeDocumentMoniker": "V8WSAU_HSZF_2024251.Application\\ActivityService.cs",
+              "ToolTip": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Application\\ActivityService.cs",
+              "RelativeToolTip": "V8WSAU_HSZF_2024251.Application\\ActivityService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAywBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T13:12:12.382Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FoodService.cs",
+              "DocumentMoniker": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Application\\FoodService.cs",
+              "RelativeDocumentMoniker": "V8WSAU_HSZF_2024251.Application\\FoodService.cs",
+              "ToolTip": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Application\\FoodService.cs",
+              "RelativeToolTip": "V8WSAU_HSZF_2024251.Application\\FoodService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T12:45:26.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Tests.cs",
+              "DocumentMoniker": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Test\\Tests.cs",
+              "RelativeDocumentMoniker": "V8WSAU_HSZF_2024251.Test\\Tests.cs",
+              "ToolTip": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Test\\Tests.cs",
+              "RelativeToolTip": "V8WSAU_HSZF_2024251.Test\\Tests.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwFsBAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-08T19:23:44.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FoodDataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Persistence.MsSql\\FoodDataProvider.cs",
+              "RelativeDocumentMoniker": "V8WSAU_HSZF_2024251.Persistence.MsSql\\FoodDataProvider.cs",
+              "ToolTip": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Persistence.MsSql\\FoodDataProvider.cs",
+              "RelativeToolTip": "V8WSAU_HSZF_2024251.Persistence.MsSql\\FoodDataProvider.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T20:05:38.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ActivityDataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Persistence.MsSql\\ActivityDataProvider.cs",
+              "RelativeDocumentMoniker": "V8WSAU_HSZF_2024251.Persistence.MsSql\\ActivityDataProvider.cs",
+              "ToolTip": "C:\\Users\\rumin\\OneDrive\\Asztali g\u00E9p\\OE-t\u00E1rgyak\\Halad\u00F3Szft\\V8WSAU_HSZF_2024251\\V8WSAU_HSZF_2024251.Persistence.MsSql\\ActivityDataProvider.cs",
+              "RelativeToolTip": "V8WSAU_HSZF_2024251.Persistence.MsSql\\ActivityDataProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T20:59:50.336Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

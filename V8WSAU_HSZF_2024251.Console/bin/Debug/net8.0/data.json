@@ -1,0 +1,274 @@
+{
+    "Pets": [
+        {
+            "PetId": "0",
+            "Name": "Buddy",
+            "Sex": "Male",
+            "Species": "Dog",
+            "Age": 5,
+            "LivingSpace": "Backyard"
+        },
+        {
+            "PetId": "1",
+            "Name": "Mittens",
+            "Sex": "Female",
+            "Species": "Cat",
+            "Age": 3,
+            "LivingSpace": "Indoor"
+        }
+    ],
+    "Foods": [
+        {
+            "FoodId": "0",
+            "Name": "Kibble",
+            "UnitOfMeasurement": "kg",
+            "Quantity": 10.0,
+            "WarningThreshold": 2.0
+        },
+        {
+            "FoodId": "1",
+            "Name": "Vegetables",
+            "UnitOfMeasurement": "kg",
+            "Quantity": 5.0,
+            "WarningThreshold": 1.0
+        },
+        {
+            "FoodId": "2",
+            "Name": "Insects",
+            "UnitOfMeasurement": "grams",
+            "Quantity": 100.0,
+            "WarningThreshold": 20.0
+        }
+    ],
+    "Activities": [
+        {
+            "ActivityId": "0",
+            "Date": "2024-07-20 06:35:35",
+            "Type": "Play",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": null,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "1",
+            "Date": "2024-05-06 05:58:37",
+            "Type": "Feeding",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": "1",
+            "Consumed": 0.5,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "2",
+            "Date": "2024-03-07 11:57:27",
+            "Type": "Play",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": null,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "3",
+            "Date": "2024-06-07 18:26:27",
+            "Type": "Feeding",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": "1",
+            "Consumed": 0.5,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "4",
+            "Date": "2024-07-27 21:09:01",
+            "Type": "Play",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": null,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "5",
+            "Date": "2024-10-25 19:31:16",
+            "Type": "Feeding",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": "1",
+            "Consumed": 0.5,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "6",
+            "Date": "2024-10-10 14:12:50",
+            "Type": "Play",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": null,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "7",
+            "Date": "2024-01-05 22:12:13",
+            "Type": "Feeding",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": "1",
+            "Consumed": 0.5,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "8",
+            "Date": "2024-10-11 09:57:21",
+            "Type": "Play",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": null,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "9",
+            "Date": "2024-09-24 03:29:33",
+            "Type": "Feeding",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": "1",
+            "Consumed": 0.5,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "10",
+            "Date": "2024-09-08 08:26:23",
+            "Type": "Play",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": null,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "11",
+            "Date": "2024-10-18 19:32:15",
+            "Type": "Feeding",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": "1",
+            "Consumed": 0.5,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "12",
+            "Date": "2024-04-11 00:36:03",
+            "Type": "Play",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": null,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "13",
+            "Date": "2024-09-21 04:36:36",
+            "Type": "Feeding",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": "1",
+            "Consumed": 0.5,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "14",
+            "Date": "2024-11-05 05:42:14",
+            "Type": "Play",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": null,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "15",
+            "Date": "2024-11-22 09:31:17",
+            "Type": "Feeding",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": "1",
+            "Consumed": 0.5,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "16",
+            "Date": "2024-06-12 20:50:50",
+            "Type": "Play",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": null,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "17",
+            "Date": "2024-02-03 22:36:45",
+            "Type": "Feeding",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": "1",
+            "Consumed": 0.5,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "18",
+            "Date": "2024-06-06 19:36:46",
+            "Type": "Play",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": null,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "19",
+            "Date": "2024-02-04 00:03:02",
+            "Type": "Feeding",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": "1",
+            "Consumed": 0.5,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "20",
+            "Date": "2024-04-14 04:25:05",
+            "Type": "Play",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": null,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "21",
+            "Date": "2024-02-28 20:19:35",
+            "Type": "Feeding",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": "1",
+            "Consumed": 0.5,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "22",
+            "Date": "2024-03-25 17:07:19",
+            "Type": "Play",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": null,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "23",
+            "Date": "2024-10-30 10:01:57",
+            "Type": "Feeding",
+            "Comments": "Activity for pet Buddy",
+            "FoodEntityFK": "1",
+            "Consumed": 0.5,
+            "PetEntityFK": "1"
+        },
+        {
+            "ActivityId": "24",
+            "Date": "2024-08-22 09:31:33",
+            "Type": "Play",
+            "Comments": "Activity for pet Mittens",
+            "FoodEntityFK": null,
+            "PetEntityFK": "2"
+        },
+        {
+            "ActivityId": "25",
+            "Date": "2024-06-22 12:44:45",
+            "Type": "Feeding",
+            "Comments": "Activity for pet Mittens",
+            "FoodEntityFK": "0",
+            "Consumed": 0.3,
+            "PetEntityFK": "2"
+        },
+        {
+            "ActivityId": "26",
+            "Date": "2024-03-17 04:26:53",
+            "Type": "Play",
+            "Comments": "Activity for pet Mittens",
+            "FoodEntityFK": null,
+            "PetEntityFK": "2"
+        }
+    ]
+}
